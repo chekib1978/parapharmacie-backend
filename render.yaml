@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: parapharmacie-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SUPABASE_URL
+        value: https://jvyvilqdnbjavxbwysdb.supabase.co
+      - key: SUPABASE_SERVICE_KEY
+        sync: false
+      - key: CORS_ORIGIN
+        value: "*"
